@@ -1,3 +1,7 @@
+# 2016-06-20
+* ENG-7024: Fixing loading animation for question searches for Chrome
+* ENG-7027: Fixing internal API call to record end user interaction
+
 # 2016-06-16
 * ENG-6997: Remove Question Views charts from Dashboard view
 
