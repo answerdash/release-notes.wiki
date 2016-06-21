@@ -1,3 +1,6 @@
+# 2016-06-21
+* ENG-7026: Potential fix for cross-domain iFrame issue with IE11 and Edge browsers affecting spothero.com
+
 # 2016-06-20
 * ENG-7024: Fixing loading animation for question searches for Chrome
 * ENG-7027: Fixing internal API call to record end user interaction
