@@ -1,3 +1,6 @@
+# 2016-06-27
+* ENG-7047: Fixing issue with missing AnswerBase link when max questions to show is set to 10
+
 # 2016-06-21
 * ENG-7026: Fixing cross-domain iFrame issue with IE11 and Edge browsers affecting spothero.com
 
