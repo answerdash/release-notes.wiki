@@ -1,3 +1,6 @@
+# 2016-06-29
+* Added basic app state support (ENG-7038) for the upcoming AnswerDash native mobile SDKs on iOS and Android
+
 # 2016-06-27
 * ENG-7047: Fixing issue with missing AnswerBase link when max questions to show is set to 10
 
