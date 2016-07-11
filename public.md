@@ -1,3 +1,7 @@
+# 2016-07-11
+* ENG-7048: Fixing the date axis in the A/B test results graph being shifted one day
+* For mobile web (native) experience, set input field for email address to launch keyboard in email mode on touch
+
 # 2016-06-29
 * Added basic app state support (ENG-7038) for the upcoming AnswerDash native mobile SDKs on iOS and Android
 
