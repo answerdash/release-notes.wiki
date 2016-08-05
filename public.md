@@ -1,3 +1,7 @@
+# 2016-08-05
+* ENG-7170: Added support for app states for a flexibility to show different question groups in the same page
+* Customers can update their credit card without a Stripe plan
+
 # 2016-07-11
 * ENG-7048: Fixing the date axis in the A/B test results graph being shifted one day
 * For mobile web (native) experience, set input field for email address to launch keyboard in email mode on touch
