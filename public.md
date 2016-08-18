@@ -1,3 +1,6 @@
+# 2016-08-16
+* ENG-6852: Update to AnswerDash Snippet FAQ
+
 # 2016-08-05
 * ENG-7170: Added support for app states for a flexibility to show different question groups in the same page
 * Customers can update their credit card without a Stripe plan
