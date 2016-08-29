@@ -1,11 +1,11 @@
 # 2016-08-29
 * Support for customers using the Zendesk Embeddable (aka “Web Widget”) for Zopim live chat who want us to front end their live chat.
 * A series of end-user tool UI improvements toward the new design including:
-  *** ENG-7226: Full-width search underneath the "Popular Questions" label
-  *** ENG-7224: Thin, modern border around the AnswerHub and pop-out answers, and removal of the `frameSize` style setting
-  *** ENG-7225: Make Lato the new default font
-  *** ENG-7250: Update default colors for the new AnswerDash brand
-  *** Keep paying customers using defaults on the old default colors
+1. ENG-7226: Full-width search underneath the "Popular Questions" label
+2. ENG-7224: Thin, modern border around the AnswerHub and pop-out answers, and removal of the `frameSize` style setting
+3. ENG-7225: Make Lato the new default font
+4. ENG-7250: Update default colors for the new AnswerDash brand
+5. Keep paying customers using defaults on the old default colors
 
 # 2016-08-16
 * ENG-6852: Update to AnswerDash Snippet FAQ
@@ -19,7 +19,7 @@
 * For mobile web (native) experience, set input field for email address to launch keyboard in email mode on touch
 
 # 2016-06-29
-* Added basic app state support (ENG-7038) for the upcoming AnswerDash native mobile SDKs on iOS and Android
+* ENG-7038: Added basic app state support for the upcoming AnswerDash native mobile SDKs on iOS and Android
 
 # 2016-06-27
 * ENG-7047: Fixing issue with missing AnswerBase link when max questions to show is set to 10
