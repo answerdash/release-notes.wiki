@@ -1,3 +1,9 @@
+# 2016-09-06
+* ENG-6873: Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in customer tools
+* ENG-7233: Updating color on live chat disabled button
+* ENG-7309: Thin, rounded border on AnswerBase windows
+* Fixed the horizontal scroll bug in the end-user tool
+
 # 2016-08-29
 * Support for customers using the Zendesk Embeddable (aka “Web Widget”) for Zopim live chat who want us to front end their live chat.
 * ENG-7226: Full-width search underneath the "Popular Questions" label
