@@ -1,3 +1,6 @@
+# 2016-09-08
+* ENG-7327: Fixing a bug in Chrome where AnswerBase didn’t display any question groups or questions
+
 # 2016-09-06
 * ENG-6873: Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in customer tools
 * ENG-7233: Updating color on live chat disabled button
