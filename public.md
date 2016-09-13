@@ -1,3 +1,7 @@
+# 2016-09-12
+* ENG-7328: To set up an A/B test, direct customers to contact AnswerDash support  
+* Update street address and remove phone number in account confirmation email and other DashMail emails
+
 # 2016-09-08
 * ENG-7327: Fixing a bug in Chrome where AnswerBase didn’t display any question groups or questions
 
