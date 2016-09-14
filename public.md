@@ -1,3 +1,7 @@
+# 2016-09-14
+* ENG-7324: Hide the search bar on the new question form, live chat form and contact info screen in the end-user tool. This is on web, not mobile.
+* ENG-7331: Small usability improvement for dropdown menus in native Android apps integrating AnswerDash.
+
 # 2016-09-12
 * ENG-7328: To set up an A/B test, direct customers to contact AnswerDash support  
 * Update street address and remove phone number in account confirmation email and other DashMail emails
