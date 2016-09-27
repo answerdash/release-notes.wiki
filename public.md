@@ -1,3 +1,9 @@
+# 2016-09-26
+* Updated Customer Tools with new branding, including colors and logo
+* Various UI and UX improvements in Customer Tools
+* Fixed AnswerBase display bug on Firefox
+* ENG-7356: Security and maintenance updates
+
 # 2016-09-14
 * ENG-7324: Hide the search bar on the new question form, live chat form and contact info screen in the end-user tool. This is on web, not mobile.
 * ENG-7331: Small usability improvement for dropdown menus in native Android apps integrating AnswerDash.
