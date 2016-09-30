@@ -1,3 +1,10 @@
+# 2016-09-30
+* ENG-7327: Fix bugs in AnswerBase on Safari and IE
+* ENG-7356: Security and maintenance updates
+* Update contact info screenshots in Customer Tools
+* Update branding colors and logo in Zendesk App
+* Fix bugs in end-user tool for IE9 and IE10
+
 # 2016-09-26
 * Updated Customer Tools with new branding, including colors and logo
 * Various UI and UX improvements in Customer Tools
@@ -16,7 +23,7 @@
 * ENG-7327: Fixing a bug in Chrome where AnswerBase didn’t display any question groups or questions
 
 # 2016-09-06
-* ENG-6873: Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in customer tools
+* ENG-6873: Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in Customer Tools
 * ENG-7233: Updating color on live chat disabled button
 * ENG-7309: Thin, rounded border on AnswerBase windows
 * Fixed the horizontal scroll bug in the end-user tool
