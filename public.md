@@ -1,3 +1,7 @@
+# 2016-10-10
+* ENG-7399: Infer site hierarchy from on-page signals to determine appState
+* ENG-7356: Security and maintenance updates
+
 # 2016-09-30
 * ENG-7327: Fix bugs in AnswerBase on Safari and IE
 * ENG-7356: Security and maintenance updates
