@@ -1,3 +1,8 @@
+# 2016-10-20
+* Removed end-user tool dependency on pageviews and answerviews tables 
+* Created new database tables and API routes for bot-related settings and logging
+* ENG-7356: Security and maintenance updates
+
 # 2016-10-10
 * ENG-7399: Infer site hierarchy from on-page signals to determine appState
 * ENG-7356: Security and maintenance updates
@@ -62,7 +67,7 @@
 
 # 2016-06-20
 * ENG-7024: Fixing loading animation for question searches for Chrome
-* ENG-7027: Fixing internal API call to record end user interaction
+* ENG-7027: Fixing internal API call to record end-user tool interaction
 
 # 2016-06-16
 * ENG-6997: Remove Question Views charts from Dashboard view
@@ -98,7 +103,7 @@
 
 # 2015-09-21
 * Administrators can now adjust the vertical offset of the Answer Tab up and down (20-80%, default 50%).
-* An end user click in page whitespace now dismisses the Answer Hub.
+* An end-user tool click in page whitespace now dismisses the Answer Hub.
 
 # 2015-09-18
 * Zendesk Tickets may now be synced via API rather than email.
