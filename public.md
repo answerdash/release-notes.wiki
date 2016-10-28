@@ -1,3 +1,12 @@
+# 2016-10-28
+* ENG-7236, ENG-7237: For new customer, disables object search and AnswerBase by default gs and logging
+* ENG-7356: Security and maintenance updates
+* ENG-7238: For mobile native web browser, only show 3 Popular Questions, and reduce the hub size to half screen
+* ENG-7234: Uppercase button text in the end-user tool
+* ENG-7232: Removed icons from end-user tool buttons
+* ENG-7231: Changed default question button text to 'Submit a question'
+* ENG-7239: Changed AnswerBase link text to "See more questions..."
+
 # 2016-10-20
 * Removed end-user tool dependency on pageviews and answerviews tables 
 * Created new database tables and API routes for bot-related settings and logging
