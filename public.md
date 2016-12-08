@@ -1,3 +1,6 @@
+# 2016-12-08
+* ENG-7548: Fixed text readability in object search for customers with dark background color style settings
+
 # 2016-10-28
 * ENG-7236, ENG-7237: For new customer, disables object search and AnswerBase by default gs and logging
 * ENG-7356: Security and maintenance updates
