@@ -122,3 +122,42 @@
 * Content Gap Analytics now show actual counts rather than (10+) where there are more than 10.
 * Pages and Question Groups have been moved from the Settings page to their own pages.
 * Improved usability managing Pages and Question Groups.
+
+# 2014-12-16
+* New dashboard! As you can see, we have a new dashboard design, as well as some handy new analytics about top pages and the top Q&A on each top page.
+
+# 2014-11-19
+* Zendesk Help Center integration! You can now sync Zendesk Help Center articles as AnswerDash Q&A. Check it out in [settings](https://tools.answerdash.com/settings?name=zendesk).
+
+# 2014-10-17
+* Length restrictions on new questions: questions must be at least three words and fewer than 500 characters.
+* Non-question filtering: by default, any new question that has no question mark will be placed in a separate tab on your moderation page. We won't send an alert about it, but we'll still send it to your support email address.
+
+# 2014-09-26
+* Automatic Q&A content review. We've added a handy panel to the moderation page that provides you useful feedback on the quality of your question and answer.
+
+# 2014-09-26
+* Analytics date filtering. You can now view arbitrary date ranges of analytics content on the dashboard, including sliding time windows, specific date ranges, and windows after a particular date.
+
+# 2014-09-16
+* New settings and setup design! We've redesigned the settings and setup process to be much more streamlined and organized. Let us know what you think!
+
+# 2014-08-10
+* New analytics dashboard! We now show key metrics about AnswerDash usage in a single place. Want more data? Send us a request via the AnswerDash tab and we'll get right on it.
+
+# 2014-07-22
+* Live chat integration! We now support [live chat integration](https://tools.answerdash.com/setup?step=livechat), allowing your visitors to launch live chat from AnswerDash.
+
+# 2014-07-15
+* Escalate to your ticketing system! You can [specify your support email address](https://tools.answerdash.com/setup?step=support) and we'll properly escalate AnswerDash question to it, separate from our question notification emails.
+
+# 2014-06-20
+* Custom topics! You can now add any topic you want to a question, in addition to those we extract automatically. Fine tune your questions to appear exactly where you want them.
+
+# 2014-05-22
+* New search. Our new search algorithm does a much better job of finding the relevant topics inside of selections. You also now have much more fine grained control over exactly which topics a question concerns. Whenever AnswerDash finds a topic in a search, it will show all of the questions with that topic.
+* New design. We've overhauled the design of the end user search tool, providing frequently asked questions, an easier way to ask new questions, and a much cleaner visual design. We've usability tested this thoroughly and have found it to be a major improvement over the previous design. We hope you like it!
+* New moderator tools. We've completely redesigned the moderation tools to be faster, easier to use, and more reliable.
+* New dashboard. When you log in, you'll now be directed to a new dashboard full of useful information about your use of AnswerDash, including information about your subscription or free trial, summary analytics, unanswered questions, and setup steps. Expect to see a lot more on this dashboard soon!
+* New pricing plans. We now have much simpler pricing plans, based simply on the number of tab clicks that your visitors do in a month. When you go over, service continues as usual, but you won't be able to respond to new questions unless you upgrade or until the end of the monthly cycle.
+* Release notes. This page is new too!
