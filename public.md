@@ -1,5 +1,12 @@
 # 2017-02-23
 
+* Add new circular help button as an alternative to the tab design. [Visit style settings](https://tools.answerdash.com/settings?name=style) to try it out! (ENG-7228)
+* For a cleaner look, hide triangle on expanded hub's tab; hide tab on the expanded hub altogether when object search is disabled (ENG-7235)
+* Trending Topics UI refinements and security update (ENG-7774, ENG-7759)
+* Improve app states to accept URL-encoded strings (ENG-7129)
+* Fix phantom floating tab bug that haunted hub visibility API users (ENG-7653)
+* Minor bug fixes and other enhancements (ENG-7786, ENG-7228, ENG-7726, ENG-7765)
+
 # 2016-12-08
 * ENG-7548: Fixed text readability in object search for customers with dark background color style settings
 
