@@ -8,29 +8,29 @@
 * Minor bug fixes and other enhancements (ENG-7786, ENG-7228, ENG-7726, ENG-7765)
 
 # 2016-12-08
-* ENG-7548: Fixed text readability in object search for customers with dark background color style settings
+* Fixed text readability in object search for customers with dark background color style settings (ENG-7548)
 
 # 2016-10-28
-* ENG-7236, ENG-7237: For new customer, disables object search and AnswerBase by default gs and logging
-* ENG-7356: Security and maintenance updates
-* ENG-7238: For mobile native web browser, only show 3 Popular Questions, and reduce the hub size to half screen
-* ENG-7234: Uppercase button text in the end-user tool
-* ENG-7232: Removed icons from end-user tool buttons
-* ENG-7231: Changed default question button text to 'Submit a question'
-* ENG-7239: Changed AnswerBase link text to "See more questions..."
+* For new customer, disables object search and AnswerBase by default gs and logging (ENG-7236, ENG-7237)
+* Security and maintenance updates (ENG-7356)
+* For mobile native web browser, only show 3 Popular Questions, and reduce the hub size to half screen (ENG-7238)
+* Uppercase button text in the end-user tool (ENG-7234)
+* Removed icons from end-user tool buttons (ENG-7232)
+* Changed default question button text to 'Submit a question' (ENG-7231)
+* Changed AnswerBase link text to "See more questions..." (ENG-7239)
 
 # 2016-10-20
 * Removed end-user tool dependency on pageviews and answerviews tables 
 * Created new database tables and API routes for bot-related settings and logging
-* ENG-7356: Security and maintenance updates
+* Security and maintenance updates (ENG-7356)
 
 # 2016-10-10
-* ENG-7399: Infer site hierarchy from on-page signals to determine appState
-* ENG-7356: Security and maintenance updates
+* Infer site hierarchy from on-page signals to determine appState (ENG-7399)
+* Security and maintenance updates (ENG-7356)
 
 # 2016-09-30
-* ENG-7327: Fix bugs in AnswerBase on Safari and IE
-* ENG-7356: Security and maintenance updates
+* Fix bugs in AnswerBase on Safari and IE (ENG-7327)
+* Security and maintenance updates (ENG-7356)
 * Update contact info screenshots in Customer Tools
 * Update branding colors and logo in Zendesk App
 * Fix bugs in end-user tool for IE9 and IE10
@@ -39,64 +39,64 @@
 * Updated Customer Tools with new branding, including colors and logo
 * Various UI and UX improvements in Customer Tools
 * Fixed AnswerBase display bug on Firefox
-* ENG-7356: Security and maintenance updates
+* Security and maintenance updates (ENG-7356)
 
 # 2016-09-14
-* ENG-7324: Hide the search bar on the new question form, live chat form and contact info screen in the end-user tool. This is on web, not mobile.
-* ENG-7331: Small usability improvement for dropdown menus in native Android apps integrating AnswerDash.
+* Hide the search bar on the new question form, live chat form and contact info screen in the end-user tool. This is on web, not mobile. (ENG-7324) 
+* Small usability improvement for dropdown menus in native Android apps integrating AnswerDash. (ENG-7331)
 
 # 2016-09-12
-* ENG-7328: To set up an A/B test, direct customers to contact AnswerDash support  
+* To set up an A/B test, direct customers to contact AnswerDash support (ENG-7328)
 * Update street address and remove phone number in account confirmation email and other DashMail emails
 
 # 2016-09-08
-* ENG-7327: Fixing a bug in Chrome where AnswerBase didn’t display any question groups or questions
+* Fixing a bug in Chrome where AnswerBase didn’t display any question groups or questions (ENG-7327)
 
 # 2016-09-06
-* ENG-6873: Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in Customer Tools
-* ENG-7233: Updating color on live chat disabled button
-* ENG-7309: Thin, rounded border on AnswerBase windows
+* Removing several unwanted tooltips from the end-user tool and their corresponding custom labels in Customer Tools (ENG-6873)
+* Updating color on live chat disabled button (ENG-7233)
+* Thin, rounded border on AnswerBase windows (ENG-7309)
 * Fixed the horizontal scroll bug in the end-user tool
 
 # 2016-08-29
 * Support for customers using the Zendesk Embeddable (aka “Web Widget”) for Zopim live chat who want us to front end their live chat.
-* ENG-7226: Full-width search underneath the "Popular Questions" label
-* ENG-7224: Thin, modern border around the AnswerHub and pop-out answers, and removal of the `frameSize` style setting
-* ENG-7225: Make Lato the new default font
-* ENG-7250: Update default colors for the new AnswerDash brand
+* Full-width search underneath the "Popular Questions" label (ENG-7226)
+* Thin, modern border around the AnswerHub and pop-out answers, and removal of the `frameSize` style setting (ENG-7224) 
+* Make Lato the new default font (ENG-7225) 
+* Update default colors for the new AnswerDash brand (ENG-7250) 
 * Keep paying customers using defaults on the old default colors
 
 # 2016-08-16
-* ENG-6852: Update to AnswerDash Snippet FAQ
+* Update to AnswerDash Snippet FAQ (ENG-6852)
 
 # 2016-08-05
-* ENG-7170: Added support for app states for a flexibility to show different question groups in the same page
+* (ENG-7170) Added support for app states for a flexibility to show different question groups in the same page
 * Customers can update their credit card without a Stripe plan
 
 # 2016-07-11
-* ENG-7048: Fixing the date axis in the A/B test results graph being shifted one day
+* Fixing the date axis in the A/B test results graph being shifted one day (ENG-7048)
 * For mobile web (native) experience, set input field for email address to launch keyboard in email mode on touch
 
 # 2016-06-29
-* ENG-7038: Added basic app state support for the upcoming AnswerDash native mobile SDKs on iOS and Android
+* Added basic app state support for the upcoming AnswerDash native mobile SDKs on iOS and Android (ENG-7038)
 
 # 2016-06-27
-* ENG-7047: Fixing issue with missing AnswerBase link when max questions to show is set to 10
+* Fixing issue with missing AnswerBase link when max questions to show is set to 10 (ENG-7047)
 
 # 2016-06-21
-* ENG-7026: Fixing cross-domain iFrame issue with IE11 and Edge browsers affecting spothero.com
+* Fixing cross-domain iFrame issue with IE11 and Edge browsers affecting spothero.com (ENG-7026)
 
 # 2016-06-20
-* ENG-7024: Fixing loading animation for question searches for Chrome
-* ENG-7027: Fixing internal API call to record end-user tool interaction
+* Fixing loading animation for question searches for Chrome (ENG-7024)
+* Fixing internal API call to record end-user tool interaction (ENG-7027)
 
 # 2016-06-16
-* ENG-6997: Remove Question Views charts from Dashboard view
+* Remove Question Views charts from Dashboard view (ENG-6997)
 
 # 2016-06-14
-* ENG-6874: The count bubble has been removed from the tab
-* ENG-6956: When dragging a question group, the other question group box now has visual feedback that it's the target.
-* ENG-6985: Fixed a bug where setting a Page to "None" (no new questions) wasn’t displaying correctly.
+* The count bubble has been removed from the tab (ENG-6874)
+* When dragging a question group, the other question group box now has visual feedback that it's the target. (ENG-6956)
+* Fixed a bug where setting a Page to "None" (no new questions) wasn’t displaying correctly. (ENG-6985)
 
 # 2016-06-06
 * Major UI update for [Pages](https://tools.answerdash.com/app/pages). The new Pages is much cleaner. It also introduces the first prominent drag-and-drop interface to appear in AnswerDash. Check out Question Groups in the new Pages.
