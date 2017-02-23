@@ -1,6 +1,7 @@
 # 2017-02-23
 
-* Add new circular help button as an alternative to the tab design. [Visit style settings](https://tools.answerdash.com/settings?name=style) to try it out! (ENG-7228)
+* Add new circular help button as an alternative to the tab design. [Visit style settings](https://tools.answerdash.com/settings?name=style) to try it out!
+(ENG-7228)
 * For a cleaner look, hide triangle on expanded hub's tab; hide tab on the expanded hub altogether when object search is disabled (ENG-7235)
 * Trending Topics UI refinements and security update (ENG-7774, ENG-7759)
 * Improve app states to accept URL-encoded strings (ENG-7129)
