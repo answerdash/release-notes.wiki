@@ -7,6 +7,51 @@
 * Fix phantom floating tab bug that haunted hub visibility API users (ENG-7653)
 * Minor bug fixes and other enhancements (ENG-7786, ENG-7228, ENG-7726, ENG-7765)
 
+# 2017-02-13
+* Minor improvements to Trending Topics (ENG-7760, ENG-7617)
+
+# 2017-02-10
+* Trending Topics preview release to key customers. (ENG-7617, ENG-7617)
+* Minor bug fixes and other enhancements (ENG-7722, ENG-7747, ENG-7709)
+
+# 2017-01-28
+* Fix bug appearing in Firefox
+
+# 2017-01-26
+* New live chat integration with InContact! (ENG-7456) [Visit live chat settings](https://tools.answerdash.com/settings?name=livechat) to integrate AnswerDash with your InContact live chat.
+* Remove horizontal line appearing under search bar on iOS devices (ENG-7593)
+
+# 2017-01-24
+
+* Fix whitespace bug on the embedded hub (for native mobile AnswerDash)
+* Enhancements to backend NLP service (ENG-7697, ENG-7640, ENG-7640)
+* Release NLP language support for Romanian (ENG-7675)
+* Add backend search support for Latvian and Lithuanian (ENG-7679)
+
+# 2017-01-14
+
+* Fix bug on iOS when a user touches the search bar (ENG-7526)
+* Make search bar on iOS look consistent with other platforms(ENG-7528)
+* Testing infrastructure improvements (ENG-7615, ENG-6381, ENG-7324)
+
+# 2017-01-06
+
+* Add x-button so users can more easily close AnswerDash after finding their answer (ENG-6381)
+* Hide search bar on views where end-users might be confused by its presence such as the New Question and Live Chat forms (ENG-7352)
+* Include a clear search button in the search bar on iOS, a feature we already had on other mobile platforms (ENG-7069, ENG-7631)
+* Hide Object Search settings in Customer Tools, as we're planning a major redesign of this feature (ENG-7370)
+* AnswerDash uptime monitoring added to testing infrastructure (ENG-7615)
+* Database maintenance and miscellaneous updates/improvements (ENG-7370, ENG-7618)
+
+# 2016-12-19
+
+* Use AnswerDash logo and nicer font in "Powered by AnswerDash" (ENG-7253)
+* Make AnswerDash size more responsive to different mobile device sizes (ENG-7527)
+* Match Submit button color on New Question form to other buttons in AnswerDash (ENG-7302)
+* Change maximum font size setting to 15 for non-whitelabeled customers (ENG-7557)
+* Update Salesforce integration logos in Customer Tools (ENG-7556)
+* Testing infrastructure updates
+
 # 2016-12-08
 * Fixed text readability in object search for customers with dark background color style settings (ENG-7548)
 
