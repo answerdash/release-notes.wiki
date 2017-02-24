@@ -56,7 +56,7 @@
 * Fixed text readability in object search for customers with dark background color style settings (ENG-7548)
 
 # 2016-10-28
-* For new customer, disables object search and AnswerBase by default gs and logging (ENG-7236, ENG-7237)
+* For new customer, disables object search and AnswerBase by default (ENG-7236, ENG-7237)
 * Security and maintenance updates (ENG-7356)
 * For mobile native web browser, only show 3 Popular Questions, and reduce the hub size to half screen (ENG-7238)
 * Uppercase button text in the end-user tool (ENG-7234)
