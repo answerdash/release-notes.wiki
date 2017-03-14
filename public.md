@@ -1,3 +1,13 @@
+# 2017-03-10
+
+* Added core support for Chinese language (ENG-7125)
+* Fix live chat availability for certain customers using our LiveChat integration (ENG-7713)
+* Testing upgrades and minor bug fixes
+
+# 2017-03-03
+
+(Stay tuned for the notes on this release)
+
 # 2017-02-23
 
 * New circular help button design now available as an alternative to the tab design. (ENG-7228) [Visit style settings](https://tools.answerdash.com/settings?name=style) to try it out!
