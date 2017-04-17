@@ -1,3 +1,9 @@
+# 2017-04-15
+
+* On LiveChat integration, cover a rare load timing issue affecting AnswerDash chat availability (ENG-7713)
+* Upgrade charts and graphs on the Dashboard to use Chart.js version 2 (ENG-7892)
+* New launch switch design in customer tools (ENG-7775)
+
 # 2017-03-10
 
 * Added core support for Chinese language (ENG-7125)
