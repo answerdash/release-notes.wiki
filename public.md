@@ -9,7 +9,7 @@
 * Fix for missing live chat button with the FreshDesk live chat integration
 
 # 2017-10-17
-* Almost all of AnswerDash end-user experience now leveraging new AI-powered Answer Agent system (ENG-8292 ENG-8258)
+* Almost all of AnswerDash end-user experience now leveraging the new AI-powered Answer Agent system (ENG-8292 ENG-8258)
 * Search Autosuggest released, upgrading UX and analytics around search (ENG-8211, ENG-8210, ENG-8262, ENG-8213, ENG-8275, ENG-8261)
 * Highly visible back arrow in the AnswerHub
 * New Freshdesk live chat integration (ENG-8241)
