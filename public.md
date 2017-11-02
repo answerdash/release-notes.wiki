@@ -1,326 +1,172 @@
-***************************************************
-*** Bullets needed on new additions below       ***
-***************************************************
-
 # 2017-10-26
-
-Stylistic tweak and backend updates for AnswerBase (ENG-8317, ENG-8288)
+* Stylistic tweak and backend updates for AnswerBase (ENG-8317, ENG-8288)
 
 # 2017-10-24
-
-Improve UX on back arrow in the end-user tool (eng-8298)
-Fix initial message transfer for SnapEngage live chat integration (eng-8311)
+* Improve UX on back arrow in the end-user tool (ENG-8298)
+* Fix initial message transfer for SnapEngage live chat integration (ENG-8311)
 
 # 2017-10-18
-
-Fix for missing live chat button with the FreshDesk live chat integration
-
-***************************************************
-*** FURTHER NOTES SUMMARIZING NEEDED BELOW HERE ***
-***************************************************
+* Fix for missing live chat button with the FreshDesk live chat integration
 
 # 2017-10-17
-
-Minor bug fixes and enhancements (ENG-8275)
-Use regular default param instead of named via destructuring
-Merge branch 'eut-bypass-answer-agent-for-questiongroupssearch-eng-8292'
-Remove custom code from MOO German Conversion A/B test (ENG-8294)
-Merge branch 'freshdesk-livechat-integration-eng-8241' Resolved conflicts
-Fix cross-origin issues with Search Autosuggest logging request (ENG-8213)
-Pin backbone.paginator version to fix Q&A UI not loading (ENG-8282)
-Merge branch 'remove-answer-agent-feature-flag-eng-8258'
-Merge branch 'search-autosuggest-handle-unsupported-locales-eng-8275'
-Adjusted the placement of question mark on mobile circle button ENG-8004
-Merge branch 'comment-out-old-analytics-eng-8276'
-One more update on the back arrow ENG-8256
-Merge branch 'back-arrow-enhancement-eng-8256'
-Merge branch 'preserve-search-when-back-from-qa-eng-8249'
-Merge branch 'search-autosuggest-in-answerbase-eng-8261'
-Disable Search Autosuggest on embedded hub for iOS (ENG-8262)
-Merge branch 'snap-engage-initial-message-transfer-eng-8172'
-Fix apparent syntax error
-Address eslint errors
-Merge pull request #120 from answerdash/search-auto-suggest-ui-eng-8211
-Merge pull request #116 from answerdash/prepare-auto-suggest-data-eng-8210
+* Almost all of AnswerDash end-user experience now leveraging new AI-powered Answer Agent system (ENG-8292 ENG-8258)
+* Search Autosuggest released, upgrading UX and analytics around search (ENG-8211, ENG-8210, ENG-8262, ENG-8213, ENG-8275, ENG-8261)
+* Highly visible back arrow in the AnswerHub
+* New Freshdesk live chat integration (ENG-8241)
+* Add initial message support to SnapEngage integration (ENG-8172)
+* Fixed positioning on question mark in mobile circle help button (ENG-8004)
+* Improved back navigation UX (ENG-8256, ENG-8249)
 
 # 2017-09-19
-
-fixing php undefined property errors
-(tag: ad-1.5.2017.09.18.1) fixing php warning: for invalid argument supplied for foreach()
+* Minor bug fixes and enhancements
 
 # 2017-09-15
-
-Merge branch 'adjust-livechat-for-rise-broadband-eng-8242'
-fix syntax error, unexpected 'else' ln. 52
-Fix flow errors
-Merge pull request #117 from answerdash/livechat-perpage
-Merge branch 'exclude-unassigned-question-groups-from-global-text-search-eng-8179'
-Turn off unreleased CT2 nav links in dev env
-Make embedded hub title tag more descriptive
+* Ability to enable/disable live chat on individual Pages now provided in Site Settings > Live chat and in Pages
+* Exclude unassigned question groups from search (ENG-8179)
+* Make mobile usage more clear in analytics reports
 
 # 2017-08-18
-
-Merge branch 'analytics-2-conditionally-show-livechat-and-ticket-volume-cards-eng-8231'
+* In the new Dashboard, only show Ticket Volume and Live Chat volume cards for customers who receive support tickets and live chat (ENG-8231)
 
 # 2017-08-14
-
-Analytics 2: Update ticket and live chat labels for clarity
-Merge branch 'analytics-2-more-refinements'
-Analytics 2: Take 2 fixing link in Popular Question card
-Analytics 2: Fix link in Popular Questions card
-Fixed arrow animation for question expansion mode ENG-8217
-Merge branch 'question-unexpandable-bug-8217'
-Merge branch 'analytics-2-refinements'
-Merge pull request #112 from answerdash/analytics-2
-Merge branch 'dedicated-answer-screen-eng-8180'
+* Clicking or touching Q&A now slides to a dedicated answer screen, instead of the old expand/collapse accordion UI (ENG-8180)
+* New Dashboard analytics released, replacing the old Dashboard in customer tools
+* Minor enhancements around Q&A selection (ENG-8217)
 
 # 2017-07-21
-
-Add Flow type annotations for EUT code to force live chat availability (ENG-8199)
-Remove Content Gaps UI (ENG-8199)
-Merge branch 'olark-force-24-hour-availability-eng-8148'
+* Remove Content Gaps from Analytics, now superceded by Trending Topics (ENG-8199)
+* Fix Olark live chat availability issue impacting certain customers (ENG-8148)
 
 # 2017-07-19
-
-Removed the 'Review' column from CT1 Q&A ENG-8154
+* Removed the obsolete "Review" column from the Q&A tab in customer tools (ENG-8154)
 
 # 2017-07-18
-
-Changed the color for x-icon and number in contentreview to dark yellow eng-8154
-Fix auto correct for questions ENG-8154
-Merge branch 'spell-checker-off-for-all-locales-eng-8154'
-Merge branch 'soft-delete-question-eng-7882'
-Update react-dom to match other react versions
+* Improve UX for warnings in Q&A content review tool (ENG-8154)
+* Disable problematic spell checker tool in Q&A content review (ENG-8154)
+* Improve backend analytics handling of deleted Q&A (ENG-7882)
 
 # 2017-07-11
-
-Merge pull request #113 from answerdash/feature-flag-for-new-search-endpoint-eng-8136
-Only log conversion click events when an A/B test is active (ENG-8159)
-Adjust popout qa view header height so it won't be cut off eng-8153
+* Minor adjustment to Q&A header height in the hub (ENG-8153)
+* Enable internal testing of AI-powered Answer Agent from the end-user tool in production (ENG-8136)
+* Technical backend efficiency improvement with conversion event logging for A/B testing (ENG-8159)
 
 # 2017-06-29
-
-Quick fix on new question header getting cut off issue ENG-8149
-Fix textarea alignment issue in popout question answerOpinionView ENG-8145
-Fixed a loophole on logging entryid in page_events on object search ENG-8061
-Show the submit a question button view instead of directly showing the newQuestionForm when there's no results for an object search, in order to track page_ev
-correctly. ENG-8091
-Merge branch 'object-search-position-off-eng-8135'
-Change the default of new_question_action to null upon new page creation
-Removed outdated variable
-update arrow style and animation
-Add animation to the new question svg arrows
-Added new arrow but could not animate it
-Adjust inline popup spacing for both newQuestionForm and liveChatForm ENG-7974
-fix left spacing issue in deflection search ENG-8133
-Fix the spacing issue of regular search introduced by triangle removal ENG-8133
-Fix trending topics topic selector width
-Merge branch 'style-settings-for-hub-body-text-color-and-unbolded-header-text-eng-8110-eng-8111'
-Fix lint error caused by ENG-8119
-Removed powered_by labels from uiStrings file ENG-8119
-Remove triangles before questions in enduser tool and adjust spacing ENG-8103
-Keep `Powered by` in English for all locales ENG-8119
-Merge branch 'custom-label-value-acceptance-issue-eng-8109'
-Fix the new popout link and helpfulness survey alignment on answerbase newQuestionForm ENG-7974
-Adjust the background color for answers and questions hover effect ENG-8099
-Merge branch 'pop-out-videos-eng-7974'
-Fixed flow error ENG-8061
-Merge pull request #110 from answerdash/entry-id-not-logged-on-every-evt-eng-8061
+* Default new Pages to "No new questions (don't show the button)"
+* Adjust inline popup spacing for both newQuestionForm and liveChatForm ENG-7974
+* Add new style customizations: Hub body text color and bold/unbold header text (ENG-8110, ENG-8111)
+* Remove triangles preceding questions in the hub, and other design refinements (ENG-8103, ENG-8133, ENG-8135, ENG-8145, ENG-8149, ENG-8091)
+* Keep "Powered by" in English across all locales (ENG-8119)
+* Improve special character handling in custom label fields (ENG-8109)
+* Soften background color of Q&A on hover (ENG-8099)
+* More intuitive icon for popping out answers (ENG-7974)
+* Improve analytics tracking of AnswerDash usage (ENG-8061)
+* Other minor bug fixes and enhancements (ENG-8061)
 
 # 2017-06-19
-
-Fix Spanish helpfulness label (ENG-8108)
-Merge pull request #109 from answerdash/remove-option-to-unsync-qa-eng-7885
-Make flow ignore the promise module's index.js.flow file
-Trending topics minor improvement: location filter flashing ENG-8102
-moving demo scripts to 'ad-demos'
-Adjust the font size in suggested question dropdowns ENG-8031
-Add a disabled option when there's no related topics
+* Improve Spanish translation of helpfulness button (ENG-8108)
+* Remove option to unsync Q&A in a knowledge base integration, as it makes things difficult to reason about (ENG-7885)
+* Adjust the font size in the Suggested Questions dropdown (ENG-8031)
+* In Trending Topics, better handle the case when there are no related topics
+* Minor enhancement to location filter in Trending Topics (ENG-8102)
 
 # 2017-06-13
-
-Touch up trending topics styles ENG-8031
-added a function to update question's moderated and visible states. (ENG-8093)
-Merge branch 'ab-testing-pure-deflection-frontend-integration-1-eng-7992'
-Merge pull request #108 from answerdash/trending-topics-select-multiple-topics-eng-8031
-Merge branch 'ab-testing-pure-deflection-frontend-integration-eng-7992'
+* Multiple topic selection feature, minor design refinements in Trending Topics (ENG-8031)
+* Enhancements around pure deflection AnswerDash for A/B testing (ENG-7992)
+* Minor enhancements around question visibility (ENG-8093)
 
 # 2017-06-07
-
-synchronizer: fixing "Cannot redeclare class Query" error
-introduce logging to syncmappings.php and syncsettings.php
-adding logging for validation errors
+* Minor enhancements for knowledge base synchronization
 
 # 2017-06-05
-
-Remove siteid check in visitor inclusion logic for MOO's German A/B test (ENG-8036)
+* Minor enhancement, part 2 (ENG-8063)
 
 # 2017-06-02
-
-Merge branch 'write-custom-code-for-ab-test-inclusion-on-moo-com-german-pages-eng-8036'
-archiving unused scripts
+* Minor enhancement, part 1 (ENG-8063)
 
 # 2017-05-31
-
-Merge branch 'revert-or-update-changes-to-ab-testing-functionality-made-for-the-ring-ab-test-eng-7326'
-Merge pull request #106 from answerdash/add-js-api-to-open-answerbase-eng-8027
+* Introduce JavaScript API function `AnswerDash.base.open()` for opening the AnswerBase programmatically (ENG-8027)
+* Restore A/B testing functionality that was temporarily offline for maintenance (ENG-7326)
 
 # 2017-05-31
-
-moving analytics unit test to 'ad-services' repo
-moving unit tests for services to 'ad-services' repo (ENG-8063)
-moving 'services' to new repo: ad-services (ENG-8063)
-Merge pull request #107 from answerdash/adjust-space-for-pure-deflection-ad-eng-7991
-decode email's subject and body (for question) (ENG-6798)
-turning off the validation for base url in create new site (ENG-8047)
-turning off the validation for base url in CT1 Settings (ENG-8047)
+* Refine spacing in the pure deflection version of AnswerDash (ENG-7991)
+* Decode HTML special characters in emails generated when user submits a question (ENG-6798)
+* Allow more kinds of domains for a site's base URL (ENG-8047)
+* Other minor bug fixes and enhancements (ENG-8063)
 
 # 2017-05-23
-
-Send proper null value to Redshift for page_events.ab_condition (ENG-8049)
-fixing SQLiteExecutionContext (ENG-8033)
-moving 'queues' to its own repo (ENG-8035)
-Merge branch 'fix-ab-testing-exclusion-mechanism-and-make-more-flexible-eng-8033'
+* Make exclude-visitor mechanism in A/B testing more flexible (ENG-8033)
+* Other minor bug fixes and enhancements (ENG-8049, ENG-8035)
 
 # 2017-05-18
-
-this should be done in a branch, reverting back chgs
-new EUT routing for /search (ENG-8030)
-fixing 'Uncaught TypeError' for Bold Chat for prechat fields (ENG-8024)
-Filled a loophole for the live chat switch bug fix eng-7999
-Merge pull request #105 from answerdash/live-chat-setting-switch-bug-eng-7999
-a few more logging so we know what's going on with 'recordclick' and 'recordentry' end points
-adding error logging so i know wwhy it was failing
-Don't assume ab_condition is in recordclick arguments (part of ENG-7350)
-Merge pull request #104 from answerdash/record-click-new-question-eng-7925
-fixing content review UnicodeEncodeError and adding some more logging (ENG-8006)
-Merge branch 'populate-page-events-ab-condition-in-postgres-db-eng-7350'
-moving answerdash-jquery-2.1.4.js to enduser dir (ENG-8011)
-moving utility tasks tests to unit/servies
-moving image proxy tests to 'ad-testing'
-moving ask new question tests to 'ad-testing' repo
-moving ask new question tests to 'ad-testing' repo
-moving all db related scripts to 'ad-database' repo
-moving 'queries' to ad-database repo
-fixing the link to system/logs.php
-moving synchronizer to 'ad-testing' repo
-moving 'synchronizer' to its own repo (ENG-7997)
-Changed trending topics legend from "good shape" to "good health" eng-7961
-moving 'database' dir. to its own repo: ad-database, moving test db setup, analytics and activity_etl to ad-testing
+* Improve analytics tracking on user question submission (ENG-7925)
+* Begin leveraging the new AI-powered Answer Agent from the end-user tool (ENG-8030)
+* Improve usability of live chat enable/disable switch in Site Settings (ENG-7999) 
+* Tweak language in Trending Topics legend text (ENG-7961)
+* Fix error with Bold Chat integration's pre-chat fields (ENG-8024)
+* Other minor bug fixes and enhancements (ENG-8011, ENG-8006, ENG-7350)
 
 # 2017-05-06
-
-for Test db, make sure comments are added to stored procedures
-added back missing comments to qazzow stored procedures
-Revised the answerdash.min.js load size in snippet.php
-remove password reference from dynamic categories config files
-archiving unused scripts
-Merge pull request #103 from answerdash/remove-lodash-to-improve-load-size-eng-7920
-Filter out Ticket Crawls from sites that are temporarily suspended. Adding enabled = 1 lets us filter out individual sites.
-set integrations_authentication.enabled to not null
-adding enabled column to integrations_authentication
-rebase stored procedures from Prod
-updating analytics test setup script
-updating mysql test setup script per latest db update
-rebase dbschema.sql and archive old sql scripts
+* Reduce size of the AnswerDash script back to ~45KB, after a recent change inadvertently increased it (ENG-7920)
+* Other minor bug fixes and enhancements 
 
 # 2017-05-02
-
-Tweak CT2 package.json versions to try and resolve breakage
-Pin remaining unpinned versions in package.json
-Merge pull request #100 from answerdash/remove-snippet-status-flag-on-launchswitch-eng-7909
-Remove feature flag for Trending Topics drilldown (ENG-7894)
-Merge pull request #102 from answerdash/trending-topics-delete-suggested-question-eng-7960
-replace repo-01 with https://repo.answerdash.com/sinopia
-Merge pull request #101 from answerdash/trending-topics-actionable-suggested-questions-eng-7951
-Test data cleanup
-seperate test data from snapshot.sql
-cleaning up Test db setup scripts
+* Release the Trending Topics drilldown to customers (ENG-7894)
+* New ability to convert Suggested Questions into published questions or delete them in the Trending Topics drilldown (ENG-7960, ENG-7951)
+* Remove confusing snippet status indicator from site launch switch (ENG-7909)
+* Other minor bug fixes and enhancements 
 
 # 2017-04-26
-
-moving tools-api to a new repo: ad-testing
-one more try for, look for KeyError for 'topicgroups' in api response
-per ENG-7910, we're nolonger returning 'topicgroups' field for 'recordentry' api
-test user updates
-End-user tool styles tweak: Make panel buttons uppercase, not all buttons
-Another try on the SUBSCRIPTION undefined bug fix eng-7916
-we're returning [] for topicgroups for 'recordentry'
-Merge branch 'fix-open-answerhub-delay-eng-7910'
-adding 'created' to pages table
-Fixed a lint error in trendingTopics
-Fixed the trending topics redis locale api call bug when there's no data eng-7946
-Fixed the flow check error for trending topics eng-7940
-Fixed the z-index error for CT1 circle button switch eng-7942
-Merge pull request #99 from answerdash/trending-topics-locale-select-load-error-eng-7940
-Fixing the SUBSCRIPTION is not defined bug in CT1 settings ENG-7916
-Fixed some lint errors on trendingTopics and LaunchSwitch
-Merge pull request #98 from answerdash/trending-topics-location-query-fix-eng-7908
-Update README.md
-Update README.md
-fixing 'sslv3 alert handshake failure'
-add a potential fix for "Operation timed out after 0 milliseconds with 0 out of 0 bytes received" (ENG-7863)
-
-***************************************************
-*** END FURTHER NOTES SUMMARIZING NEEDED        ***
-***************************************************
+* Improve response time for opening the AnswerHub (ENG-7910)
+* Fix glitch with "Circle button on/off" switch in Site Settings > Style (ENG-7942)
+* Fix bugs with locales in Trending Topics (ENG-7940, ENG-7946)
+* Fix bug with location filter in Trending Topics (ENG-7908)
+* Other minor bug fixes and enhancements (ENG-7863, ENG-7916, ENG-7940)
 
 # 2017-04-17
-
-Fix bug with LiveChat integration affecting some customers (ENG-7713)
-More switch design enhancements in customer tools (ENG-7775)
-Various stylistic enhancements for Trending Topics (ENG-7806, ENG-7874, ENG-7892, ENG-7921, ENG-7874, ENG-7907)
+* Fix bug with LiveChat integration affecting some customers (ENG-7713)
+* More switch design enhancements in customer tools (ENG-7775)
+* Various design enhancements for Trending Topics (ENG-7806, ENG-7874, ENG-7892, ENG-7921, ENG-7874, ENG-7907)
 
 # 2017-04-11
-
 * On LiveChat integration, cover a rare load timing issue affecting AnswerDash chat availability (ENG-7713)
 * Upgrade charts and graphs on the Dashboard to use Chart.js version 2 (ENG-7892)
 * New launch switch design in customer tools (ENG-7775)
 
 # 2017-03-30
-
-Minor bug fixes and enhancements (ENG-7863, ENG-6200)
+* Minor bug fixes and enhancements (ENG-7863, ENG-6200)
 
 # 2017-03-29
-
-Minor bug fixes and enhancements (ENG-7863, ENG-7865)
+* Minor bug fixes and enhancements (ENG-7863, ENG-7865)
 
 # 2017-03-25
-
-Backend enhancements updates (ENG-7840)
-Japanese and Korean language support improvements (ENG-7851, ENG-7125)
+* Backend enhancements updates (ENG-7840)
+* Japanese and Korean language support improvements (ENG-7851, ENG-7125)
 
 # 2017-03-16
-
-Turn on Trending Topics for all new customers
-Fixed the required_error locale issue.
-Update Zopim live chat integration instructions (ENG-7814)
-Backend enhancements for Salesforce integration (ENG-7833)
+* Turn on Trending Topics for all new customers
+* Fixed the required_error locale issue.
+* Update Zopim live chat integration instructions (ENG-7814)
+* Backend enhancements for Salesforce integration (ENG-7833)
 
 # 2017-03-10
-
 * Added core support for Chinese language (ENG-7125)
 * Fix live chat availability for certain customers using our LiveChat integration (ENG-7713)
 * Testing upgrades and minor bug fixes
 
 # 2017-03-03
-
-Updated Zopim live chat integration instructions
-Simplify zopim integration for multiple sites with 1 account (ENG-7814)
-Minor bug fixes (ENG-7812, ENG-7627)
+* Updated Zopim live chat integration instructions
+* Simplify zopim integration for multiple sites with 1 account (ENG-7814)
+* Minor bug fixes (ENG-7812, ENG-7627)
 
 # 2017-03-01
-
 * Adjusted circle button shadow and centered question mark. ENG-7808
 
 # 2017-02-25
-
 * Allow hyphens in Zendesk and Freshdesk domains (ENG-7799)
 * Added better logic for button/hub toggling - circle help button ticket ENG-7228
 * Fix links in release notes
 
 # 2017-02-23
-
 * New circular help button design now available as an alternative to the tab design. (ENG-7228) [Visit style settings](https://tools.answerdash.com/settings?name=style) to try it out!
 * For a cleaner look, hide triangle on expanded hub's tab; hide tab on the expanded hub altogether when object search is disabled (ENG-7235)
 * Trending Topics UI refinements and security update (ENG-7774, ENG-7759)
@@ -343,20 +189,17 @@ Minor bug fixes (ENG-7812, ENG-7627)
 * Remove horizontal line appearing under search bar on iOS devices (ENG-7593)
 
 # 2017-01-24
-
 * Fix whitespace bug on the embedded hub (for native mobile AnswerDash)
 * Enhancements to backend NLP service (ENG-7697, ENG-7640, ENG-7640)
 * Release NLP language support for Romanian (ENG-7675)
 * Add backend search support for Latvian and Lithuanian (ENG-7679)
 
 # 2017-01-14
-
 * Fix bug on iOS when a user touches the search bar (ENG-7526)
 * Make search bar on iOS look consistent with other platforms(ENG-7528)
 * Testing infrastructure improvements (ENG-7615, ENG-6381, ENG-7324)
 
 # 2017-01-06
-
 * Add x-button so users can more easily close AnswerDash after finding their answer (ENG-6381)
 * Hide search bar on views where end-users might be confused by its presence such as the New Question and Live Chat forms (ENG-7352)
 * Include a clear search button in the search bar on iOS, a feature we already had on other mobile platforms (ENG-7069, ENG-7631)
@@ -365,7 +208,6 @@ Minor bug fixes (ENG-7812, ENG-7627)
 * Database maintenance and miscellaneous updates/improvements (ENG-7370, ENG-7618)
 
 # 2016-12-19
-
 * Use AnswerDash logo and nicer font in "Powered by AnswerDash" (ENG-7253)
 * Make AnswerDash size more responsive to different mobile device sizes (ENG-7527)
 * Match Submit button color on New Question form to other buttons in AnswerDash (ENG-7302)
@@ -376,9 +218,39 @@ Minor bug fixes (ENG-7812, ENG-7627)
 # 2016-12-08
 * Fixed text readability in object search for customers with dark background color style settings (ENG-7548)
 
-***************************************************
-*** FILL IN GAP IN RELEASE NOTES HERE           ***
-***************************************************
+# 2016-12-03
+* Improvements around automated test converage
+
+# 2016-11-30
+* AnswerBot can now use question groups or dynamically-generated categories (ENG-7370)
+
+# 2016-11-22
+* Improvement in backend efficiency for analytics computations (ENG-7490)
+* Add instructions for common live chat integration issues
+
+# 2016-11-16
+* Improvements around automated test converage
+
+# 2016-11-15
+* Technical enhancements around chatbot analytics tracking
+* Other minor enhancements (ENG-7496)
+
+# 2016-11-13
+* Another fix related to select dropdown UX on iPad using the native mobile SDK (ENG-7482)
+
+# 2016-11-12
+* Enable global text search by default for new customers
+* Technical enhancements around chatbot analytics tracking
+* Improvements to select dropdown UX on iPad using the native mobile SDK (ENG-7482)
+
+# 2016-11-07
+* Technical backend enhancement relating to page-view tracking
+
+# 2016-11-05
+* Improvements to select dropdown UX in iOS mobile SDK (ENG-7482)
+
+# 2016-10-30
+* Minor bug fixes and enhancements (ENG-7410)
 
 # 2016-10-28
 * For new customer, disables object search and AnswerBase by default (ENG-7236, ENG-7237)
